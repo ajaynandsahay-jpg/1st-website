@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajaynandsahay-jpg.github.io/1st-website/sitemap.xml
